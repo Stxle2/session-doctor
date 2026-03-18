@@ -309,7 +309,7 @@ class Doctor:
                 f"after line {issue.orphan_line} and strip {issue.error_loop_count} error-loop turns"
             )
 
-        path = issue.session_path
+        path = issue.session_path  # ToolIdIssue.session_path (not .path)
         target_tid = issue.tool_id
         orphan_line = issue.orphan_line
 
